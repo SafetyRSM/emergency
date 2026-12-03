@@ -1,0 +1,19 @@
+{
+  "name": "ฉุกเฉิน",
+  "short_name": "ฉุกเฉิน",
+  "description": "ระบบแจ้งเหตุฉุกเฉินและเช็คชื่ออพยพ",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "theme_color": "#dc2626",
+  "background_color": "#f8fafc",
+  "icons": [
+    {
+      "src": "./icon-512.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
